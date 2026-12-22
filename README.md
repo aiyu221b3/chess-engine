@@ -70,8 +70,3 @@ ok | params: 5.75M | loss: 4.1078 | val: [...]
 * [ ] Playing strength benchmarks against Stockfish at fixed Elo levels
 
 
-
-
-Let me know if you want this trimmed even shorter, adjusted for a specific repo name, or if there are any other phrasing rules you want saved to your style profile.
-
-```
